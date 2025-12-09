@@ -1,0 +1,20 @@
+{
+  "node": {
+    "603858d505bf05714bbed7f5ed58bf2a6611c464b2": {
+      "workers": {
+        "app/about/page": {
+          "moduleId": "[project]/.next-internal/server/app/about/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "saveToWaitlist",
+          "filename": "src/app/actions.ts"
+        }
+      },
+      "layer": {
+        "app/about/page": "action-browser"
+      },
+      "exportedName": "saveToWaitlist",
+      "filename": "src/app/actions.ts"
+    }
+  },
+  "edge": {}
+}

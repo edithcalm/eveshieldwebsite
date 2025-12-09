@@ -1,0 +1,43 @@
+{
+  "node": {
+    "603858d505bf05714bbed7f5ed58bf2a6611c464b2": {
+      "workers": {
+        "app/about/page": {
+          "moduleId": "[project]/.next-internal/server/app/about/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "saveToWaitlist",
+          "filename": "src/app/actions.ts"
+        },
+        "app/page": {
+          "moduleId": "[project]/.next-internal/server/app/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/ai/flows/community-risk-modeling.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "saveToWaitlist",
+          "filename": "src/app/actions.ts"
+        }
+      },
+      "layer": {
+        "app/about/page": "action-browser",
+        "app/page": "action-browser"
+      },
+      "filename": "src/app/actions.ts",
+      "exportedName": "saveToWaitlist"
+    },
+    "40ffd28114eae027b11afdca1cf066e6bd20243440": {
+      "workers": {
+        "app/page": {
+          "moduleId": "[project]/.next-internal/server/app/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/ai/flows/community-risk-modeling.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "communityRiskModeling",
+          "filename": "src/ai/flows/community-risk-modeling.ts"
+        }
+      },
+      "layer": {
+        "app/page": "action-browser"
+      },
+      "filename": "src/ai/flows/community-risk-modeling.ts",
+      "exportedName": "communityRiskModeling"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "rt1K+d1etSDHvGVXfS8GcvDNb3AQEOA+spPWL5wIqDY="
+}
